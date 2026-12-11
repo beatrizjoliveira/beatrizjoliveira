@@ -1,7 +1,7 @@
 ## Bem-vindo ao meu repositório 👋
 
-Sou estudante de Engenharia de Software (5ª semestre) em formação, com experiência administrativa, conhecimentos em tecnologia, análise de dados e design gráfico, e interesse em ingressar profissionalmente na área de TI.
-Atualmente, participo do programa voluntário de iniciação científica, onde coloco em prática a pesquisa acadêmica e conhecimentos adquiridos durante o curso.
+Sou estudante de Engenharia de Software (6º semestre) em formação, com experiência administrativa, conhecimentos em tecnologia, análise de dados e design gráfico, e interesse em ingressar profissionalmente na área de TI.
+Já participei do programa voluntário de iniciação científica, onde coloquei em prática a pesquisa acadêmica e conhecimentos adquiridos durante o curso.
 Seja livre para navegar no meu repositório, conhecer um pouco mais de como eu aplico as minhas ideias ao código.
 
 ## Ferramentas de trabalho ⚒
